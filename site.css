@@ -32,5 +32,5 @@ figure{margin-inline:0}
 figure img{display:block;width:100%;height:auto}
 figcaption{margin-top:.4rem;color:var(--quiet)}
 footer{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem;border-top:1px solid var(--hair);padding-block:1rem;color:var(--quiet);font-size:.8rem}
-body:not(.page-home) h1{font-size:clamp(2rem,6vw,3.5rem);letter-spacing:-.035em}
+body:not(.page-home) h1{font-size:clamp(1.6rem,4vw,2.125rem);letter-spacing:-.035em}
 .contact-card h2{margin-block:1.6rem .35rem;letter-spacing:0}
