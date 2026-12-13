@@ -1,0 +1,33 @@
+:root{color-scheme:light;--paper:#d8dacb;--ink:#191916;--quiet:#52534d;--hair:#b7baaa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}
+.mast,footer{padding-inline:clamp(1rem,5vw,4rem)}
+.mast{border-bottom:1px solid var(--hair)}
+nav ul{list-style:none;margin:0;padding:.55rem 0;display:flex;flex-wrap:wrap;gap:.15rem clamp(.65rem,2.5vw,2rem);align-items:center}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:.08em;overflow-wrap:anywhere}
+nav a{display:inline-block;padding:.45rem .15rem;text-decoration:none;font-size:.875rem}
+nav li:first-child a{font-weight:750;letter-spacing:.13em}
+nav a:hover,nav a[aria-current]{text-decoration:underline}
+a:focus-visible{outline:2px solid currentColor;outline-offset:.25rem}
+.skip{position:absolute;left:.8rem;top:.7rem;background:var(--paper);padding:.5rem;transform:translateY(-180%);z-index:2}
+.skip:focus{transform:none}
+main{margin-inline:auto;max-width:52rem;padding:clamp(2rem,8vw,6rem) clamp(1rem,5vw,4rem)}
+h1,h2,p,ul,figure{margin-block-start:0}
+h1{font-size:clamp(2.1rem,8.8vw,5.5rem);line-height:1;letter-spacing:-.045em;margin-block-end:1.5rem}
+h2{font-size:clamp(1rem,3vw,1.4rem);line-height:1.24;letter-spacing:.035em;margin-block:2.5rem .8rem}
+p,main ul{max-width:62ch;margin-block-end:1.05rem}
+.label{margin-block-end:.45rem}
+.page-home h1 + p{font-size:clamp(1.15rem,3vw,1.55rem)}
+.production{margin-block-start:2.5rem;padding-block-start:1.4rem;border-top:1px solid var(--hair)}
+.production h2{margin-block-start:0}
+.prod-id{display:block;font-size:.73rem;color:var(--quiet);letter-spacing:.14em;margin-block-end:.5rem}
+.actions{display:flex;flex-wrap:wrap;column-gap:1.25rem;font-weight:680;font-size:.875rem;margin-block-start:2rem}
+.actions a{padding-block:.35rem}
+.missing{border:1px solid var(--hair);padding:1rem;color:var(--quiet)}
+.archive-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.5rem}
+figure{margin-inline:0}
+figure img{display:block;width:100%;height:auto}
+figcaption{margin-top:.4rem;color:var(--quiet)}
+footer{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem;border-top:1px solid var(--hair);padding-block:1rem;color:var(--quiet);font-size:.8rem}
+body:not(.page-home) h1{font-size:clamp(2rem,6vw,3.5rem);letter-spacing:-.035em}
+.contact-card h2{margin-block:1.6rem .35rem;letter-spacing:0}
