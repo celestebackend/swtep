@@ -17,7 +17,10 @@ h1{font-size:clamp(2.1rem,8.8vw,5.5rem);line-height:1;letter-spacing:-.045em;mar
 h2{font-size:clamp(1rem,3vw,1.4rem);line-height:1.24;letter-spacing:.035em;margin-block:2.5rem .8rem}
 p,main ul{max-width:62ch;margin-block-end:1.05rem}
 .label{margin-block-end:.45rem}
-.page-home h1 + p{font-size:clamp(1.15rem,3vw,1.55rem)}
+.page-home main{padding-block-start:clamp(2.25rem,6vw,4.5rem)}
+.page-home h1{font-size:clamp(1.9rem,4.8vw,2.5rem);letter-spacing:-.035em;margin-block-end:.65rem}
+.home-name{font-size:1rem;font-weight:600;margin-block-end:.1rem}
+.home-purpose{font-size:.9375rem;color:var(--quiet)}
 .production{margin-block-start:2.5rem;padding-block-start:1.4rem;border-top:1px solid var(--hair)}
 .production h2{margin-block-start:0}
 .prod-id{display:block;font-size:.73rem;color:var(--quiet);letter-spacing:.14em;margin-block-end:.5rem}
